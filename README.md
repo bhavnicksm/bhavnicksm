@@ -1,6 +1,10 @@
-<div align="center">
-<img src="https://cdn.minha.sh/banners/github/banner.png" align="center" style="width: 100%" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.minha.sh/banners/github?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.minha.sh/banners/github?theme=light" />
+    <img alt="minhash" src="https://cdn.minha.sh/banners/github?theme=light" width="100%" />
+  </picture>
+</p>
 
 ### hi, i'm [bhavnick](https://minha.sh) (minhash).
 
