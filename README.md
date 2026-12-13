@@ -8,9 +8,9 @@
 
 ### hi, i'm [bhavnick](https://minha.sh) (minhash).
 
-co-founder & cto at [feyn](https://feyn.ai) (YC P25), where we train custom specialist models on teams' own data. i spend most of my time obsessing over search, data ingestion, and inference efficiency — and tinkering with NixOS when i should be working.
+currently, i'm building [feyn AI](https://feyn.ai) (YC P25), where we train custom specialist models on teams' own data. i spend most of my time obsessing over search, data ingestion, and inference efficiency — and tinkering with NixOS when i should be working.
 
-previously, i was a senior ML engineer at yali ai (retrieval pipelines, model distillation, and low-latency LLM serving), researched multilingual tabular NLI at the university of utah ([XInfoTabS](https://github.com/XInfoTabS), FEVER @ ACL 2022), and worked at oracle and hpe. full history at [minha.sh/career](https://minha.sh/career).
+previously, i worked at a stealth-mode AI CRM startup as a senior ML engineer, scaling the team from 0 to 5+ and leading efforts across retrieval pipelines, model distillation, and low-latency LLM serving. before that, i researched multilingual tabular NLI at the university of utah ([XInfoTabS](https://github.com/XInfoTabS), FEVER @ ACL 2022) and worked at oracle and hpe. full history at [minha.sh/career](https://minha.sh/career).
 
 ### things i've worked on
 
